@@ -1,4 +1,22 @@
-Story and background
+**Story and background**
+
+Long ago the majestic penguin tribe ‘the pengulins’ arrived at the shores of the great continent “The Land of Mujibuji (we can change this)...” inhabited by the wild tribe of monkeys, ‘the monkelins’.
+
+The two tribes joined forces and formed a bond with each other and the tribe merged into the tribe of ‘Monguins’.
+As a symbol for their eternal respect for each other, the elders, of the two communities, combined their knowledge and strength to create a sacred “relic” containing immense power that could save their friends and families and loved ones from any harm. It also ensures a bright future.
+
+But sadly, the elders of the two tribes died shortly after and a quarrel arose over who should become the next elders and take possession of the “relic”, leading to a fight of epic proportions !!!! 
+
+
+
+**Character details**
+
+A Monguin is a very intelligent being, at least in terms of primitive life forms. 
+They are very territorial creatures, and the only things they value over all others, are Coconuts!
+Over time, the Monguin race has become more military and even more protective of their valued possessions.
+
+
+So, those creatures are mythical, mad and egotistic.  And most of all,  very intelligent-looking and military un-trained. If you can’t quite picture it – think of them as the result of “penguins of madagascar meets monkey combat from monkey island.”
 
 Character abilities & stats
  - cause and effect behavior for individual players
