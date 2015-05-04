@@ -16,9 +16,10 @@ They are very territorial creatures, and the only things they value over all oth
 Over time, the Monguin race has become more military and even more protective of their valued possessions.
 
 
-So, those creatures are mythical, mad and egotistic.  And most of all,  very intelligent-looking and military un-trained. If you can’t quite picture it – think of them as the result of “penguins of madagascar meets monkey combat from monkey island.”
+So, those creatures are mythical, mad and egotistic.  And most of all,  very intelligent-looking and highly military un-trained. If you can’t quite picture it – think of them as the result of “penguins of Madagascar meets monkey combat from monkey island.”
 
 Character abilities & stats
+The Monguins have a few abilities that they lend out to all the players. 
  - cause and effect behavior for individual players
 
 Character split behavior
