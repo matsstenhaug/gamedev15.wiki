@@ -10,3 +10,6 @@ Battle map
 
 Combat assets
 
+![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/swamp.png)
+![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/beacon.png)
+![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/coconutOnShrine.png)
