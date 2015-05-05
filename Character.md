@@ -20,8 +20,13 @@ So, those creatures are mythical, mad and egotistic.  And most of all,  very int
 
 Character abilities & stats
 The Monguins have a few abilities that they lend out to all (and each of them) the players. 
-The abilities can be split into two categories. 
-And not only the abilities are split. The monguins can also "split" - a non-ability ability - allowing the number of players in one team to adapt during the game. As a concept, this is relatively simple - 
+The abilities can be split into two categories: damaging abilities and support abilities. 
+And not only the abilities are split. The monguins can also "split" -let's call it a "non-ability" ability - allowing the number of players in one team to adapt during the game. As a concept, this is relatively simple - when a new player connects, the game would make room for that new player on the team of his/her choice. And it would do so through a team-based pool of stats and available damage points that get shuffled and re-assigned to all the players on one team, on each connect. 
+
+
+The figure below shows how the abilities are divided and react to each new connect. 
+
+
  - cause and effect behavior for individual players
 
 Character split behavior
