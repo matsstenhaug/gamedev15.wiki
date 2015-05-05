@@ -19,7 +19,9 @@ Over time, the Monguin race has become more military and even more protective of
 So, those creatures are mythical, mad and egotistic.  And most of all,  very intelligent-looking and highly military un-trained. If you can’t quite picture it – think of them as the result of “penguins of Madagascar meets monkey combat from monkey island.”
 
 Character abilities & stats
-The Monguins have a few abilities that they lend out to all the players. 
+The Monguins have a few abilities that they lend out to all (and each of them) the players. 
+The abilities can be split into two categories. 
+And not only the abilities are split. The monguins can also "split" - a non-ability ability - allowing the number of players in one team to adapt during the game. As a concept, this is relatively simple - 
  - cause and effect behavior for individual players
 
 Character split behavior
