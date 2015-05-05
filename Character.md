@@ -27,6 +27,3 @@ And not only the abilities are split. The monguins can also "split" -let's call 
 The figure below shows how the abilities are divided and react to each new connect. 
 ![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/Combat1P_editablev5.0.png)
 
- - cause and effect behavior for individual players
-
-Character split behavior
