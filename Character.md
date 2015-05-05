@@ -1,6 +1,6 @@
 **Story and background**
 
-Long ago the majestic penguin tribe ‘the pengulins’ arrived at the shores of the great continent “The Land of Mujibuji (we can change this)...” inhabited by the wild tribe of monkeys, ‘the monkelins’.
+Long ago the majestic penguin tribe ‘the pengulins’ arrived at the shores of the great continent “The Land of Mujibuji” inhabited by the wild tribe of monkeys, ‘the monkelins’.
 
 The two tribes joined forces and formed a bond with each other and the tribe merged into the tribe of ‘Monguins’.
 As a symbol for their eternal respect for each other, the elders, of the two communities, combined their knowledge and strength to create a sacred “relic” containing immense power that could save their friends and families and loved ones from any harm. It also ensures a bright future.
@@ -26,4 +26,6 @@ And not only the abilities are split. The monguins can also "split" -let's call 
 
 The figure below shows how the abilities are divided and react to each new connect. 
 ![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/Combat1P_editablev5.0.png)
+
+
 
