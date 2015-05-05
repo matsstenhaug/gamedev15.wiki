@@ -15,6 +15,8 @@ A Monguin is a very intelligent being, at least in terms of primitive life forms
 They are very territorial creatures, and the only things they value over all others, are Coconuts!
 Over time, the Monguin race has become more military and even more protective of their valued possessions.
 
+![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/monguinTexturedFront2.jpg)
+![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/monguinTexturedSide.jpg)
 
 So, those creatures are mythical, mad and egotistic.  And most of all,  very intelligent-looking and highly military un-trained. If you can’t quite picture it – think of them as the result of “penguins of Madagascar meets monkey combat from monkey island.”
 
@@ -26,6 +28,5 @@ And not only the abilities are split. The monguins can also "split" -let's call 
 
 The figure below shows how the abilities are divided and react to each new connect. 
 ![](https://github.com/matsstenhaug/gamedev15/blob/master/picsForWiki/Combat1P_editablev5.0.png)
-
 
 
