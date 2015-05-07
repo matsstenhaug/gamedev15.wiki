@@ -8,4 +8,4 @@ Here you can find information about:
 * [other Tech details](https://github.com/matsstenhaug/gamedev15/wiki/Technicalities)
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fZHDfp7OryE" frameborder="0" allowfullscreen></iframe>
+[Trailer](https://youtu.be/fZHDfp7OryE)
